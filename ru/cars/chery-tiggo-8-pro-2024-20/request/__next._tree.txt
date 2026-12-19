@@ -1,0 +1,11 @@
+:HL["/askar-auto-demo/_next/static/chunks/3c0t4wsz6cq5q.css","style"]
+:HL["/askar-auto-demo/_next/static/media/449ca871b3feda0d-s.p.40cuxcnm0oaf2.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/askar-auto-demo/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/askar-auto-demo/_next/static/media/7c52e903be9475d0-s.p.374pt361uf0i1.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/askar-auto-demo/media/cars/20/bc9afe74fdaf-480.webp","image"]
+5:[["children",{"s":"__PAGE__","h":160}]]
+4:[["children",{"s":"request","h":96,"c":"$Q5"}]]
+3:[["children",{"s":{"n":"slug","t":"d","k":"chery-tiggo-8-pro-2024-20","s":[]},"h":131168,"c":"$Q4"}]]
+2:[["children",{"s":"cars","h":262208,"c":"$Q3"}]]
+1:[["children",{"s":{"n":"lang","t":"d","k":"ru","s":[]},"h":393268,"c":"$Q2"}]]
+0:{"b":"nfOeh6AcQ0bcf4HLMgaT7","t":{"t":{"s":"","h":262232,"c":"$Q1"}}}

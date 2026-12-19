@@ -1,0 +1,12 @@
+:HL["/askar-auto-demo/_next/static/chunks/3c0t4wsz6cq5q.css","style"]
+:HL["/askar-auto-demo/_next/static/media/449ca871b3feda0d-s.p.40cuxcnm0oaf2.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/askar-auto-demo/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/askar-auto-demo/_next/static/media/7c52e903be9475d0-s.p.374pt361uf0i1.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/askar-auto-demo/media/cars/1/c511b1e600cc-480.webp","image",{"imageSrcSet":"/askar-auto-demo/media/cars/1/c511b1e600cc-480.webp 480w, /askar-auto-demo/media/cars/1/c511b1e600cc-960.webp 960w, /askar-auto-demo/media/cars/1/c511b1e600cc-1600.webp 1600w","imageSizes":"(min-width: 1280px) 300px, (min-width: 1024px) 24vw, (min-width: 768px) 32vw, 48vw","fetchPriority":"high"}]
+:HL["/askar-auto-demo/media/cars/4/715b5ee76680-480.webp","image",{"imageSrcSet":"/askar-auto-demo/media/cars/4/715b5ee76680-480.webp 480w, /askar-auto-demo/media/cars/4/715b5ee76680-960.webp 960w, /askar-auto-demo/media/cars/4/715b5ee76680-1600.webp 1600w","imageSizes":"(min-width: 1280px) 300px, (min-width: 1024px) 24vw, (min-width: 768px) 32vw, 48vw","fetchPriority":"high"}]
+:HL["/askar-auto-demo/media/cars/7/30e5a53b9bed-480.webp","image",{"imageSrcSet":"/askar-auto-demo/media/cars/7/30e5a53b9bed-480.webp 480w, /askar-auto-demo/media/cars/7/30e5a53b9bed-960.webp 960w, /askar-auto-demo/media/cars/7/30e5a53b9bed-1600.webp 1600w","imageSizes":"(min-width: 1280px) 300px, (min-width: 1024px) 24vw, (min-width: 768px) 32vw, 48vw","fetchPriority":"high"}]
+:HL["/askar-auto-demo/media/cars/16/e654dfd20394-480.webp","image",{"imageSrcSet":"/askar-auto-demo/media/cars/16/e654dfd20394-480.webp 480w, /askar-auto-demo/media/cars/16/e654dfd20394-960.webp 960w, /askar-auto-demo/media/cars/16/e654dfd20394-1600.webp 1600w","imageSizes":"(min-width: 1280px) 300px, (min-width: 1024px) 24vw, (min-width: 768px) 32vw, 48vw","fetchPriority":"high"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"cars","h":64,"c":"$Q3"}]]
+1:[["children",{"s":{"n":"lang","t":"d","k":"ky","s":[]},"h":131124,"c":"$Q2"}]]
+0:{"b":"nfOeh6AcQ0bcf4HLMgaT7","t":{"t":{"s":"","h":262232,"c":"$Q1"}}}
